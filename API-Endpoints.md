@@ -1,4 +1,5 @@
 # API Endpoints
+* [`/course`](https://github.com/dylanOshima/Metis-POS/wiki/Courses#api-endpoints)
 
 ## `/` 
 * / Renders the main page. *Does NOT return JSON*
@@ -61,5 +62,3 @@
 
 ### DELETE Routes
 * /inventory/delete/:id Removes an inventory item with the given id
-
-* [`/course`](link)
