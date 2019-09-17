@@ -62,17 +62,4 @@
 ### DELETE Routes
 * /inventory/delete/:id Removes an inventory item with the given id
 
-## `/course`
-### GET Routes
- * /course returns JSON array of all courses
- * /course/:id returns a JSON of the course with the specified `id`
-
-### POST Routes
- * /course Creates a new course, returns a JSON with the ID and other information
-
-### PUT Routes
- * /course/:id Updates the course with the given id.
- * /course/dishes/:id Allows for adding new items to the course. The dishes in these items must have an `id` property. Other information can be added but will be automatically filled by the database.
-
-### DELETE Routes
-* /course/delete/:id Removes the course with the given id
+* [`/course`](link)
